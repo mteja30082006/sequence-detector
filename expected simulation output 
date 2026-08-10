@@ -1,0 +1,35 @@
+Sequence Detector Simulation Output
+
+The testbench applies the following input sequence:
+
+101101011
+
+The detector is designed to detect the sequence:
+
+1011
+
+Expected behavior:
+
+Input Bit     Detected
+---------     --------
+1             0
+0             0
+1             0
+1             1
+0             0
+1             0
+0             0
+1             0
+1             1
+
+Therefore, the sequence "1011" is detected twice.
+
+Expected Detection
+
+Input:    1 0 1 1 0 1 0 1 1
+                    ↑       ↑
+Detected: 0 0 0 1 0 0 0 0 1
+
+Result
+
+The simulation successfully detects the "1011" sequence. The "detected" output becomes high when the complete sequence is recognized.
