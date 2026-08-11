@@ -1,4 +1,4 @@
-1011 Sequence Detector using Verilog HDL
+771011 Sequence Detector using Verilog HDL
 
 📌 Introduction
 
@@ -114,6 +114,4 @@ detected = 0
 
 The 1011 sequence detector was successfully designed using a Finite State Machine in Verilog HDL. The testbench verifies the detection of the required sequence, including overlapping occurrences.
 
-👩‍💻 Author
-
-Digital Logic Design Project – 1011 Sequence Detector 
+Author:M.Tejaswini
